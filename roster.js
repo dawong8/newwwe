@@ -36,7 +36,7 @@ const rosterArray = [ {
   gender: "M" 
 },{
   name: "LESLIE_FAYE", 
-  brand: "NXT",
+  brand: "RAW",
   gender: "F" 
 },{
   name: "YUNI_JANS", 
