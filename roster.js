@@ -4,7 +4,7 @@ const rosterArray = [ {
   gender: "M" 
 },{
   name: "CLARA_BLACK", 
-  brand: "NXT",
+  brand: "RAW",
   gender: "F" 
 },{
   name: "CADEN_MAXWELL", 
@@ -76,7 +76,7 @@ const rosterArray = [ {
   gender: "M" 
 },{
   name: "PRINCE_EVEREST", 
-  brand: "NXT",
+  brand: "RAW",
   gender: "M" 
 },{
   name: "STACY", 
