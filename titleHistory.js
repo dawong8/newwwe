@@ -214,7 +214,9 @@ const rawTitleData = {
 		{ name: "RINA", defenses: ["DAISY_MAYFIELD", "GIA_GO"] },
 		{ name: "BRITNEY_ROSE", defenses: ["RINA", "RINA"] },
 		{ name: "RINA", defenses: ["BRITNEY_ROSE", "ELLA_THORN", "GIA_GO"] },
-		{ name: "BRITNEY_ROSE", defenses: ["RINA", "SARAH_LAY", "GLENDA_SANCHEZ"] },
+		{ name: "BRITNEY_ROSE", defenses: ["RINA", "SARAH_LAY", "GLENDA_SANCHEZ", "SHAYLA_LA"] },
+		{ name: "GINA_FONG", defenses: ["GLENDA_SANCHEZ&CLARA_BLACK&BRITNEY_ROSE"] },
+		{ name: "CLARA_BLACK", defenses: ["GINA_FONG", "GINA_FONG", "GINA_FONG"] },
 	],
 	"SMACKDOWN": [
 		{ name: "PAIGE", defenses: ["KAITLYN&TORRIE_WILSON&ASUKA","MANDY_ROSE","KAITLYN","KAITLYN","KAITLYN"] },
@@ -344,7 +346,8 @@ const rawTitleData = {
 		{ name: "AOD", defenses: ["GIGI_FITNESS&DRIANA&AMELIA_HOPE", "AMELIA_HOPE", "SARITA", "DRIANA"] },
 		{ name: "ELISA_WATERS", defenses: ["AOD", "DRIANA", "AMELIA_HOPE", "AOD"] },
 		{ name: "LILY_JUNE", defenses: ["ELISA_WATERS"] },
-		{ name: "ELISA_WATERS", defenses: ["LILY_JUNE", "LILY_JUNE", "AMELIA_HOPE"] },
+		{ name: "ELISA_WATERS", defenses: ["LILY_JUNE", "LILY_JUNE", "AMELIA_HOPE", "LAGUNA_BLUE"] },
+		{ name: "DRIANA", defenses: ["ELISA_WATERS", "AMELIA_HOPE"] },
 	],
 	"NXT": [
 		{ name: "ASUKA", defenses: ["NIKKI_CROSS","EMBER_MOON","TAELER_HENDRIX","SUMMER_RAE","NIKKI_CROSS","EMBER_MOON&BILLIE_KAY","IVORY","KAINE"] },
@@ -412,7 +415,8 @@ const rawTitleData = {
 		{ name: "TASHA_BEE", defenses: ["YUNI_JANS"] },
 		{ name: "YUNI_JANS", defenses: ["LAGUNA_BLUE&TASHA_BEE", "TASHA_BEE", "LESLIE_FAYE"] },
 		{ name: "BRITNEY_ROSE", defenses: ["YUNI_JANS"] },
-		{ name: "CLARA_BLACK", defenses: ["BRITNEY_ROSE", "LESLIE_FAYE", "EVA_HALE", "SKYLAR_PINK", "SKYLAR_PINK"] },
+		{ name: "CLARA_BLACK", defenses: ["BRITNEY_ROSE", "LESLIE_FAYE", "EVA_HALE", "SKYLAR_PINK", "SKYLAR_PINK", "SOSHANA", "AMBER_BORNE"] },
+		{ name: "EVA_HALE", defenses: ["AMBER_BORNE&CLARA_BLACK"] },
 	],
 	"HARDCORE": [
 		{ name: "TIFFANY_VIOLET", defenses: ["MIKU&JASMINE_LOVE&SEVEN","GIGI_MONDAY"] },
@@ -500,7 +504,7 @@ const rawTitleData = {
 		{ name: "YUNI_JANS", defenses: ["MORGAN_NITRA", "GINA_FONG", "KATIE_LANG", "KEISHA_MILLER", "KEISHA_MILLER"] },
 		{ name: "KATIE_LANG", defenses: ["YUNI_JANS", "GINA_FONG", "MORGAN_NITRA", "SHAYLA_LA"] },
 		{ name: "LESLIE_FAYE", defenses: ["KATIE_LANG", "ELLA_THORN"] },
-		{ name: "CAROLINA_CHAZ", defenses: ["LESLIE_FAYE"] },
+		{ name: "CAROLINA_CHAZ", defenses: ["LESLIE_FAYE", "QUEEN_AMINAT"] },
 	],
 	"US": [
 		{ name: "UNAGI_SAYAKA", defenses: ["CAMERON&ALBA_FYRE","ALBA_FYRE","TIFFANY_STRATTON"] },
@@ -572,7 +576,7 @@ const rawTitleData = {
 		{ name: "RAINY_BRIGHT", defenses: ["GIGI_FITNESS", "YESSICA_PEREZ", "MEI_LING", "YESSICA_PEREZ", "LAGUNA_BLUE", "LAGUNA_BLUE", "YESSICA_PEREZ"] },
 		{ name: "BONNIE_REN", defenses: ["RAINY_BRIGHT", "YESSICA_PEREZ", "LILY_JUNE", "LILY_JUNE", "LAGUNA_BLUE"] },
 		{ name: "TASHA_BEE", defenses: ["BONNIE_REN&YESSICA_PEREZ&LILY_JUNE&LAGUNA_BLUE", "LAGUNA_BLUE", "LAGUNA_BLUE", "LAGUNA_BLUE"] },
-		{ name: "SARITA", defenses: ["TASHA_BEE"] },
+		{ name: "SARITA", defenses: ["TASHA_BEE", "LAGUNA_BLUE"] },
 	],
 	"ALPHA-TOP": [
 		{ name: "DREW_GULAK", defenses: ["JOHNNY_GARGANO&MR_ENVIRONMENT&LA_KNIGHT"] },
@@ -798,7 +802,8 @@ const rawTitleData = {
 		{ name: "KYLER_BLAKE", defenses: ["RYAN_TAMER", "BRADLY_WEST&VIKTOR_MAXX", "DILLY_DAM", "STEVEN_VULGAR", "VIKTOR_MAXX"] },
 		{ name: "BIG_ROD", defenses: ["KYLER_BLAKE", "BRADLY_WEST"] },
 		{ name: "CLARKSON_WILDE", defenses: ["BIG_ROD", "BRADLY_WEST", "RYAN_TAMER"] },
-		{ name: "VIKTOR_MAXX", defenses: ["BRADLY_WEST&CLARKSON_WILDE", "DILLY_DAM"] },
+		{ name: "VIKTOR_MAXX", defenses: ["BRADLY_WEST&CLARKSON_WILDE", "DILLY_DAM", "BRADLY_WEST&DILLY_DAM"] },
+		{ name: "RYAN_TAMER", defenses: ["VIKTOR_MAXX"] },
 	],
 	"MENS-NXT": [
 		{ name: "BUDDY_MURPHY", defenses: ["SHANE_HASTE","BEN_SEED","MIKE_KANELLIS","BRETT_HUNTER"] },
@@ -842,7 +847,8 @@ const rawTitleData = {
 		{ name: "BILLY_PONG", defenses: ["RYAN_TAMER", "NOAH_ACE", "TRAVIS_WEST", "R_BABY", "R_BABY&NOAH_ACE&PRINCE_EVEREST", "DEO_SPROUTS", "PRINCE_EVEREST"] },
 		{ name: "PETER_PONG", defenses: ["BILLY_PONG", "PRINCE_EVEREST", "DILLY_DAM&PRINCE_EVEREST", "COLE_FARRIS"] },
 		{ name: "OLIVER_CHASE", defenses: ["PETER_PONG"] },
-		{ name: "PRINCE_EVEREST", defenses: ["OLIVER_CHASE", "ADAM_LOCKY", "CADEN_MAXWELL&XION_OWENS&CAMERON_CROSS", "CADEN_MAXWELL"] },
+		{ name: "PRINCE_EVEREST", defenses: ["OLIVER_CHASE", "ADAM_LOCKY", "CADEN_MAXWELL&XION_OWENS&CAMERON_CROSS", "CADEN_MAXWELL", "CAMERON_CROSS"] },
+		{ name: "CADEN_MAXWELL", defenses: ["PRINCE_EVEREST", "CAMERON_CROSS-DQ"] },
 	],
 	"DOM-TOP": [
 		{ name: "DOLPH_ZIGGLER", defenses: ["PAC","SHANE_HASTE","DANIEL_BRYAN","DREW_GULAK"] },
@@ -980,7 +986,8 @@ const rawTitleData = {
 		{ name: "DIVAS UNITE", members: ["BONNIE_REN","LILY_JUNE"], defenses: ["SOLAR FLARES (VALERIA, BRITNEY_ROSE)"] },
 		{ name: "SOLAR FLARES", members: ["VALERIA","CAROLINA_CHAZ"], defenses: ["DIVAS UNITE (BONNIE_REN, LILY_JUNE)", "DIVAS UNITE (BONNIE_REN, LILY_JUNE)"] },
 		{ name: "LETHAL DOSE", members: ["MORA","STACY"], defenses: ["SOLAR FLARES (VALERIA, BRITNEY_ROSE)"] },
-		{ name: "THE BLOOBERRIES", members: ["KATIE_LANG","YUNI_JANS"], defenses: ["LETHAL DOSE (MORA, STACY)", "DRIANA & EVA_HALE-DQ"] },
+		{ name: "THE BLOOBERRIES", members: ["KATIE_LANG","YUNI_JANS"], defenses: ["LETHAL DOSE (MORA, STACY)", "DRIANA & EVA_HALE-DQ", "LETHAL DOSE (MORA, STACY)"] },
+		{ name: "DARK FORCE", members: ["CLARA_BLACK","GINA_FONG"], defenses: ["THE BLOOBERRIES (KATIE_LANG, YUNI_JANS)", "SOLAR FLARES (VALERIA, CAROLINA_CHAZ)"] },
 	],
 	"MENS-TAG": [
 		{ name: "THE BRO JOBS", members: ["JOHN_MORRISON","THE_MIZ"], defenses: ["THE WAY (JOHNNY_GARGANO, DEXTER_LUMIS) & HARSH PUNISHMENT (ILJA_DRAGUNOV, JON_MOXLEY) & EIFFEL TOWER (FANDANGO, GIOVANNI_VINCI)"] },
@@ -1065,7 +1072,7 @@ const rawTitleData = {
 		{ name: "MAYFIELD ACES", members: ["DAISY_MAYFIELD","NOAH_ACE"], defenses: [ "GOLDEN SWEETIES (LILY_JUNE, R_BABY)", "URBAN LEGENDS (TT_SLIM, TRAVIS_WEST)", "THE IT COUPLE (BECCA_FIELDS, STEVEN_VULGAR)"] },
 		{ name: "ROLE MODELS", members: ["MEI_LING","BRAD_HOLLYWOOD"], defenses: [ "MAYFIELD ACES (DAISY_MAYFIELD, NOAH_ACE)"] },
 		{ name: "SOLAR FLARES", members: ["CAROLINA_CHAZ","FENIX"], defenses: [ "ROLE MODELS (MEI_LING, BRAD_HOLLYWOOD)"] },
-		{ name: "ROLE MODELS", members: ["MEI_LING","BRAD_HOLLYWOOD"], defenses: [ "SOLAR FLARES (CAROLINA_CHAZ, FENIX)", "URBAN LEGENDS (TT_SLIM, TRAVIS_WEST)", "THE IT COUPLE (BECCA_FIELDS, STEVEN_VULGAR)", "URBAN LEGENDS (TT_SLIM, TRAVIS_WEST)", "QUEEN_AMINAT & PETER_PONG", "YESSICA_PEREZ & TOBASCO_CRUZ"] },
+		{ name: "ROLE MODELS", members: ["MEI_LING","BRAD_HOLLYWOOD"], defenses: [ "SOLAR FLARES (CAROLINA_CHAZ, FENIX)", "URBAN LEGENDS (TT_SLIM, TRAVIS_WEST)", "THE IT COUPLE (BECCA_FIELDS, STEVEN_VULGAR)", "URBAN LEGENDS (TT_SLIM, TRAVIS_WEST)", "QUEEN_AMINAT & PETER_PONG", "YESSICA_PEREZ & TOBASCO_CRUZ", "GINA_FONG & BIG_ROD"] },
 	],
 	"TRIOS": [
 		{ name: "THE STARDOM THREEDOM", members: ["KAIRI","IYO_SKY","MAYU_IWATANI"], defenses: ["RONDA_ROUSEY&MANDY_ROSE&LACEY_EVANS - THE GREAT WAR"] },
@@ -1139,7 +1146,7 @@ const rawTitleData = {
 	"DANNY_PUMPKIN": 1,
 	"SLADER": 1,
 	"JOEY_JET": 1,
-	"BILLY_PONG": 1,
+	"BILLY_PONG": 2,
 	"BRITNEY_ROSE": 1,
 },
 	"ROYAL_RUMBLE": {
